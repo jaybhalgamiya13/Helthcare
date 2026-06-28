@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Agent</title>
+</head>
+<body>
+
+<h1>Healthcare Symptom Analysis</h1>
+
+<form action="/predict" method="post">
+
+    Fever (0 or 1):
+    <input type="number" name="fever"><br><br>
+
+    Cough (0 or 1):
+    <input type="number" name="cough"><br><br>
+
+    Headache (0 or 1):
+    <input type="number" name="headache"><br><br>
+
+    Body Pain (0 or 1):
+    <input type="number" name="body_pain"><br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+{% if prediction %}
+<h2>Possible Disease: {{ prediction }}</h2>
+{% endif %}
+
+</body>
+</html>
